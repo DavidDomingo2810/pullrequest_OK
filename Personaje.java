@@ -9,6 +9,8 @@ public class Personaje {
 
     public void mostrarInfo() {
         System.out.println(nom + " tiene " + dinero + "$.");
+        System.out.println(nom+" gasta 100 dolares en ropa:");
+        System.out.println(nom+" tiene 400 dolares");
     }
 
     public static void main(String[] args) {
